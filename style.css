@@ -1,0 +1,121 @@
+body{
+    background-color: #121212;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+.circle1{
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    background: #262626;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circle2{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    background: #424242;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circle3{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background: #2D2D2D;
+    position: relative;
+}
+#hour{
+    height: 50px;
+    width: 4px;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    position: absolute;
+    bottom: 44%;
+    left: 50%;
+    transform-origin: 50% 90%;
+    transform: translateX(-50%);
+}
+#minute{
+    height: 68px;
+    width: 2px;
+    background: #FFFFFF;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 44%;
+    left: 50%;
+    transform-origin: 50% 90%;
+    transform: translateX(-50%);
+}
+#second{
+    height: 84px;
+    width: 1px;
+    background: #FF1A1A;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 44%;
+    left: 50%;
+    transform-origin: 50% 90%;
+    transform: translate(-50%);
+}
+.date{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 110px;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-family: ovo;
+}
+.coma{
+    margin-right: 7px;
+}
+#month{
+    margin-right: 10px;
+}
+.digital{
+    display: flex;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    font-family: ovo;
+    border: 2px solid gray;
+    border-radius: 5px;
+    width: 300px;
+}
+#ap{
+    font-size: 15px;
+    margin-left: 15px;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.numbers {
+    position: absolute;
+    inset: 0;
+}
+
+.number {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 24px;
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 20px;
+    font-family: Poppins;
+}
